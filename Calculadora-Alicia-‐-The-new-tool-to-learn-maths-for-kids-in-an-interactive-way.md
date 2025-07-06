@@ -5,7 +5,7 @@ Math isn’t always about numbers—sometimes, it’s about how those numbers ar
 
 Many children struggle with basic arithmetic not because they lack the intelligence, but because they lack the right visual cues to make sense of abstract ideas like addition, subtraction, and factorization.
 
-That’s exactly why we built [Calculadora ALici](https://www.calculadora-alicia.net/): to offer a math tool that shows, not just tells.
+That’s exactly why we built [Calculadora ALicia](https://www.calculadora-alicia.net/): to offer a math tool that shows, not just tells.
 ✨ What Makes This Calculator Different?
 
 Most online calculators are designed for adults. They're quick, cold, and purely functional. Children, on the other hand, need guidance, clarity, and visual feedback.
